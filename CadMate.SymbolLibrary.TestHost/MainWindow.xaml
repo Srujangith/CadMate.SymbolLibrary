@@ -1,0 +1,27 @@
+﻿<Window x:Class="CadMate.SymbolLibrary.TestHost.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:lib="clr-namespace:CadMate.SymbolLibrary.Wpf;assembly=CadMate.SymbolLibrary.Wpf"
+        xmlns:local="clr-namespace:CadMate.SymbolLibrary.TestHost"
+        Title="Symbol Library - Test Host" Width="1280" Height="760">
+    <DockPanel>
+        <ToolBar DockPanel.Dock="Top">
+            <Button Content="Open drawing..." Click="Open_Click" />
+            <Button Content="Fit to window" Click="Fit_Click" />
+            <Button Content="Clear symbols" Click="Clear_Click" />
+            <Separator />
+            <TextBlock x:Name="StatusText" VerticalAlignment="Center" Margin="6,0"
+                       Text="Click Open drawing..." />
+        </ToolBar>
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="5" />
+                <ColumnDefinition Width="360" />
+            </Grid.ColumnDefinitions>
+            <local:DrawingCanvas x:Name="DrawingArea" Grid.Column="0" />
+            <GridSplitter Grid.Column="1" Width="5" HorizontalAlignment="Stretch" Background="#FFD0D3D9" />
+            <lib:SymbolLibraryPanel x:Name="SymbolPanel" Grid.Column="2" />
+        </Grid>
+    </DockPanel>
+</Window>

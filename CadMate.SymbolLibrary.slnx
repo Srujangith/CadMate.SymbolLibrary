@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CadMate.SymbolLibrary.TestHost/CadMate.SymbolLibrary.TestHost.csproj" />
+  <Project Path="CadMate.SymbolLibrary.Wpf/CadMate.SymbolLibrary.Wpf.csproj" />
+  <Project Path="CadMate.SymbolLibrary/CadMate.SymbolLibrary.Core.csproj" />
+</Solution>
